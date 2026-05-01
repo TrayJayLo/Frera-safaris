@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title data-i18n="site_title">Frera Safaris - Adventure & Wellness Tourism</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <i class="fas fa-mountain"></i>
+                <span>Frera Safaris (U) LTD</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html" data-i18n="nav_home">Home</a></li>
+                <li><a href="tours.html" data-i18n="nav_tours">Tour Packages</a></li>
+                <li><a href="wellness.html" data-i18n="nav_wellness">Wellness Tourism</a></li>
+                <li><a href="about.html" data-i18n="nav_about">About Us</a></li>
+                <li><a href="booking.html" class="btn-book" data-i18n="nav_book">Book Now</a></li>
+            </ul>
+            <div class="language-selector">
+                <select id="languageSelect" onchange="changeLanguage(this.value)">
+                    <option value="en">English</option>
+                    <option value="pt">Português</option>
+                    <option value="es">Español</option>
+                    <option value="nl">Nederlands</option>
+                    <option value="sv">Svenska</option>
+                    <option value="it">Italiano</option>
+                    <option value="de">Deutsch</option>
+                    <option value="fr">Français</option>
+                    <option value="zh">中文</option>
+                    <option value="ar">العربية</option>
+                    <option value="ko">한국어</option>
+                    <option value="ja">日本語</option>
+                </select>
+            </div>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1 data-i18n="hero_title">Discover the Magic of Uganda's Wilderness</h1>
+            <p data-i18n="hero_subtitle">Unforgettable Adventures, Sustainable Tourism, Authentic Experiences</p>
+            <a href="tours.html" class="btn btn-primary" data-i18n="hero_btn">Explore Our Tours</a>
+        </div>
+        <video autoplay muted loop class="hero-video">
+            <source src="assets/vecteezy_rhinos-at-a-waterhole-during-sundown_1623661 - Trim.mp4" type="video/mp4">
+        </video>
+    </section>
+
+    <!-- Featured Tours Preview -->
+    <section class="featured-tours">
+        <div class="container">
+            <h2 data-i18n="featured_title">Featured Tour Destinations</h2>
+            <p class="section-subtitle" data-i18n="featured_subtitle">Experience Uganda's most iconic wildlife destinations</p>
+            
+            <div class="tours-grid">
+                <!-- Murchison Falls -->
+                <div class="tour-card">
+                    <div class="tour-image">
+                        <img src="images/2h-media-nRVVbtW2Rjs-unsplash.jpg" alt="Murchison Falls">
+                        <span class="tour-badge" data-i18n="popular">Popular</span>
+                    </div>
+                    <div class="tour-info">
+                        <h3>Murchison Falls</h3>
+                        <p data-i18n="murchison_preview">Experience the power of Uganda's most dramatic waterfall and encounter diverse wildlife</p>
+                        <div class="tour-rating">
+                            <span class="stars">★★★★★</span>
+                            <span class="rating-text">(245 reviews)</span>
+                        </div>
+                        <a href="tours.html#murchison" class="btn btn-secondary" data-i18n="learn_more">Learn More</a>
+                    </div>
+                </div>
+
+                <!-- Queen Elizabeth -->
+                <div class="tour-card">
+                    <div class="tour-image">
+                        <img src="images/wolfgang-hasselmann-7COocBblpyE-unsplash.jpg" alt="Queen Elizabeth">
+                        <span class="tour-badge" data-i18n="featured">Featured</span>
+                    </div>
+                    <div class="tour-info">
+                        <h3>Queen Elizabeth National Park</h3>
+                        <p data-i18n="queen_preview">Discover Africa's greatest wildlife concentration and unique tree-climbing lions</p>
+                        <div class="tour-rating">
+                            <span class="stars">★★★★★</span>
+                            <span class="rating-text">(198 reviews)</span>
+                        </div>
+                        <a href="tours.html#queen" class="btn btn-secondary" data-i18n="learn_more">Learn More</a>
+                    </div>
+                </div>
+
+                <!-- Bwindi Impenetrable -->
+                <div class="tour-card">
+                    <div class="tour-image">
+                        <img src="images/leila-boujnane-qSSAO8Rn6ic-unsplash.jpg" alt="Bwindi Impenetrable Forest">
+                        <span class="tour-badge" data-i18n="wildlife">Wildlife</span>
+                    </div>
+                    <div class="tour-info">
+                        <h3>Bwindi Impenetrable Forest</h3>
+                        <p data-i18n="bwindi_preview">Trek through ancient rainforests to encounter majestic mountain gorillas</p>
+                        <div class="tour-rating">
+                            <span class="stars">★★★★★</span>
+                            <span class="rating-text">(312 reviews)</span>
+                        </div>
+                        <a href="tours.html#bwindi" class="btn btn-secondary" data-i18n="learn_more">Learn More</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us -->
+    <section class="why-us">
+        <div class="container">
+            <h2 data-i18n="why_title">Why Choose Frera Safaris?</h2>
+            <div class="benefits-grid">
+                <div class="benefit-card">
+                    <i class="fas fa-leaf"></i>
+                    <h3 data-i18n="benefit_sustainable">Sustainable Tourism</h3>
+                    <p data-i18n="benefit_sustainable_desc">We're committed to preserving Uganda's natural ecosystems and supporting local communities</p>
+                </div>
+                <div class="benefit-card">
+                    <i class="fas fa-users"></i>
+                    <h3 data-i18n="benefit_expert">Expert Guides</h3>
+                    <p data-i18n="benefit_expert_desc">Our experienced and passionate guides provide in-depth knowledge and personalized service</p>
+                </div>
+                <div class="benefit-card">
+                    <i class="fas fa-shield-alt"></i>
+                    <h3 data-i18n="benefit_safety">Safety First</h3>
+                    <p data-i18n="benefit_safety_desc">We maintain the highest safety standards with certified equipment and trained staff</p>
+                </div>
+                <div class="benefit-card">
+                    <i class="fas fa-map-marked-alt"></i>
+                    <h3 data-i18n="benefit_custom">Custom Itineraries</h3>
+                    <p data-i18n="benefit_custom_desc">Tailor your adventure to match your interests, schedule, and budget perfectly</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- TripAdvisor Ratings Section -->
+    <section class="tripadvisor-section">
+        <div class="container">
+            <h2 data-i18n="ratings_title">What Travelers Say</h2>
+            <p class="section-subtitle" data-i18n="ratings_subtitle">Trusted by thousands of adventurers on TripAdvisor</p>
+            
+            <div class="ratings-container">
+                <div class="rating-card">
+                    <div class="rating-header">
+                        <img src="images/traveler1.jpg" alt="Reviewer" class="reviewer-avatar">
+                        <div class="reviewer-info">
+                            <h4>Sarah Mitchell</h4>
+                            <span class="location">United States</span>
+                        </div>
+                        <span class="ta-logo">
+                            <i class="fas fa-star" style="color: #00a699;"></i> TripAdvisor
+                        </span>
+                    </div>
+                    <div class="rating-stars">★★★★★</div>
+                    <p class="review-text" data-i18n="review1">"The Bwindi gorilla trekking experience was absolutely life-changing. Our guide was incredibly knowledgeable and made us feel safe throughout the journey."</p>
+                </div>
+
+                <div class="rating-card">
+                    <div class="rating-header">
+                        <img src="images/traveler2.jpg" alt="Reviewer" class="reviewer-avatar">
+                        <div class="reviewer-info">
+                            <h4>Marco Rossi</h4>
+                            <span class="location">Italy</span>
+                        </div>
+                        <span class="ta-logo">
+                            <i class="fas fa-star" style="color: #00a699;"></i> TripAdvisor
+                        </span>
+                    </div>
+                    <div class="rating-stars">★★★★★</div>
+                    <p class="review-text" data-i18n="review2">"Murchison Falls took my breath away. The combination of stunning landscapes, incredible wildlife, and comfortable accommodations made this unforgettable."</p>
+                </div>
+
+                <div class="rating-card">
+                    <div class="rating-header">
+                        <img src="images/traveler3.jpg" alt="Reviewer" class="reviewer-avatar">
+                        <div class="reviewer-info">
+                            <h4>Emma Johnson</h4>
+                            <span class="location">United Kingdom</span>
+                        </div>
+                        <span class="ta-logo">
+                            <i class="fas fa-star" style="color: #00a699;"></i> TripAdvisor
+                        </span>
+                    </div>
+                    <div class="rating-stars">★★★★★</div>
+                    <p class="review-text" data-i18n="review3">"Frera Safaris exceeded all my expectations. The attention to detail, sustainable practices, and genuine care for the environment set them apart."</p>
+                </div>
+            </div>
+
+            <div class="ta-badge">
+                <img src="images/Trip Advisor Icon.png" alt="TripAdvisor Certified" style="height: 40px;">
+                <p data-i18n="ta_certified">Top-Rated Safari Operator</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sustainable Tourism Commitment -->
+    <section class="sustainability">
+        <div class="container">
+            <h2 data-i18n="sustainability_title">Our Commitment to Sustainable Tourism</h2>
+            <div class="sustainability-content">
+                <div class="sustainability-text">
+                    <p data-i18n="sustainability_intro">At Frera Safaris, we believe that adventure and conservation go hand-in-hand. Every journey we arrange is designed with environmental responsibility and community benefit in mind.</p>
+                    <ul class="sustainability-list">
+                        <li data-i18n="sustainability_1">Supporting local communities through employment and revenue sharing</li>
+                        <li data-i18n="sustainability_2">Protecting wildlife habitats and supporting conservation initiatives</li>
+                        <li data-i18n="sustainability_3">Using eco-friendly practices and minimizing carbon footprint</li>
+                        <li data-i18n="sustainability_4">Educating travelers about environmental protection and cultural respect</li>
+                    </ul>
+                </div>
+                <div class="sustainability-image">
+                    <img src="images/claire-roadley-zhCsqXsQ8Mc-unsplash.jpg" alt="Sustainable Tourism">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stakeholder Logos -->
+    <section class="stakeholders">
+        <div class="container">
+            <h2 data-i18n="partners_title">Our Partners & Stakeholders</h2>
+            <p class="section-subtitle" data-i18n="partners_subtitle">Certified and recognized by leading tourism authorities</p>
+            
+            <div class="logos-grid">
+                <div class="logo-item">
+                    <img src="images/uganda-tourism-board-seeklogo.png" alt="Uganda Tourism Board">
+                </div>
+                <div class="logo-item">
+                    <img src="images/Uganda_Wildlife_Authority_Logo.jpg" alt="Uganda Wildlife Authority">
+                </div>
+                <div class="logo-item">
+                    <img src="images/Trip Advisor Icon.png" alt="TripAdvisor">
+                </div>
+                <div class="logo-item">
+                    <img src="images/uganda-registration-services-bureau-ursb-seeklogo.png" alt="URSB">
+                </div>
+                <div class="logo-item">
+                    <img src="images/association-of-uganda-tour-operators-auto-seeklogo.png" alt="Association of Uganda Tour Operators">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter Signup -->
+    <section class="newsletter">
+        <div class="container">
+            <h2 data-i18n="newsletter_title">Stay Updated on Our Adventures</h2>
+            <p data-i18n="newsletter_subtitle">Subscribe for exclusive offers, travel tips, and new destination alerts</p>
+            <form class="newsletter-form" onsubmit="subscribeNewsletter(event)">
+                <input type="email" placeholder="Enter your email" required>
+                <button type="submit" class="btn btn-primary" data-i18n="subscribe_btn">Subscribe</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>Frera Safaris (U) LTD</h4>
+                    <p data-i18n="footer_desc">Bringing adventure and conservation together for unforgettable experiences</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4 data-i18n="footer_quick_links">Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html" data-i18n="nav_home">Home</a></li>
+                        <li><a href="tours.html" data-i18n="nav_tours">Tours</a></li>
+                        <li><a href="about.html" data-i18n="nav_about">About</a></li>
+                        <li><a href="booking.html" data-i18n="nav_book">Booking</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4 data-i18n="footer_contact">Contact Us</h4>
+                    <p>Email: info@frerasafaris.com</p>
+                    <p>Phone: +256 701 534 428</p>
+                    <p>Address: Jinja, Uganda</p>
+                </div>
+                <div class="footer-section">
+                    <h4 data-i18n="footer_resources">Resources</h4>
+                    <ul>
+                        <li><a href="privacy.html" data-i18n="privacy_policy">Privacy Policy</a></li>
+                        <li><a href="terms.html" data-i18n="terms">Terms & Conditions</a></li>
+                        <li><a href="#" data-i18n="faq">FAQ</a></li>
+                        <li><a href="#" data-i18n="contact">Contact</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p data-i18n="copyright">&copy; 2026 Frera Safaris (U) LTD. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/translations.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>

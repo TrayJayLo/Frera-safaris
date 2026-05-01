@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title data-i18n="wellness_title">Wellness Tourism - Frera Safaris</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <i class="fas fa-mountain"></i>
+                <span>Frera Safaris (U) LTD</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html" data-i18n="nav_home">Home</a></li>
+                <li><a href="tours.html" data-i18n="nav_tours">Tour Packages</a></li>
+                <li><a href="wellness.html" data-i18n="nav_wellness">Wellness Tourism</a></li>
+                <li><a href="about.html" data-i18n="nav_about">About Us</a></li>
+                <li><a href="booking.html" class="btn-book" data-i18n="nav_book">Book Now</a></li>
+            </ul>
+            <div class="language-selector">
+                <select id="languageSelect" onchange="changeLanguage(this.value)">
+                    <option value="en">English</option>
+                    <option value="pt">Português</option>
+                    <option value="es">Español</option>
+                    <option value="nl">Nederlands</option>
+                    <option value="sv">Svenska</option>
+                    <option value="it">Italiano</option>
+                    <option value="de">Deutsch</option>
+                    <option value="fr">Français</option>
+                    <option value="zh">中文</option>
+                    <option value="ar">العربية</option>
+                    <option value="ko">한국어</option>
+                    <option value="ja">日本語</option>
+                </select>
+            </div>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <h1 data-i18n="wellness_header">Wellness Tourism</h1>
+        <p data-i18n="wellness_header_desc">Rejuvenate Your Mind, Body, and Spirit in Nature's Embrace</p>
+    </section>
+
+    <!-- Wellness Introduction -->
+    <section class="wellness-intro">
+        <div class="container">
+            <h2 data-i18n="wellness_philosophy">Our Wellness Philosophy</h2>
+            <p data-i18n="wellness_intro_text">At Frera Safaris, we believe that true wellness extends beyond physical health to encompass mental clarity, emotional balance, and spiritual connection. Our wellness tourism programs combine the healing power of Uganda's pristine natural environments with proven wellness practices including yoga, meditation, spa therapies, and nutritional wellness. Escape the stress of daily life and immerse yourself in transformative experiences that nourish your whole being.</p>
+        </div>
+    </section>
+
+    <!-- Wellness Programs Grid -->
+    <section class="wellness-programs">
+        <div class="container">
+            <h2 data-i18n="wellness_programs_title">Our Wellness Programs</h2>
+            <p class="section-subtitle" data-i18n="wellness_programs_desc">Carefully curated experiences for holistic health and rejuvenation</p>
+
+            <div class="wellness-grid">
+                <!-- Yoga & Meditation Retreat -->
+                <div class="wellness-package">
+                    <div class="package-image">
+                        <img src="images/jared-rice-xce530fBHrk-unsplash.jpg" alt="Yoga & Meditation">
+                        <span class="package-badge" data-i18n="retreat">Retreat</span>
+                    </div>
+                    <div class="package-content">
+                        <h3 data-i18n="yoga_meditation">Yoga & Meditation Retreat</h3>
+                        <p class="package-description" data-i18n="yoga_desc">Begin and end each day with sunrise and sunset yoga sessions overlooking Uganda's beautiful landscapes. Our certified yoga instructors guide you through asanas designed to align your body and mind, while meditation sessions deepen your inner peace and mindfulness.</p>
+                        
+                        <div class="program-details">
+                            <h4 data-i18n="includes">Includes:</h4>
+                            <ul>
+                                <li>✓ Daily yoga classes (morning & evening)</li>
+                                <li>✓ Guided meditation sessions</li>
+                                <li>✓ Breathwork (pranayama) training</li>
+                                <li>✓ Nutritious wellness meals</li>
+                                <li>✓ Wellness consultations</li>
+                                <li>✓ Nature walks and grounding exercises</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="program-duration">
+                            <span class="duration-label" data-i18n="duration">Duration:</span>
+                            <span class="duration-value">5-7 Days</span>
+                        </div>
+                        
+                        <div class="program-pricing">
+                            <span class="price-label" data-i18n="from">From:</span>
+                            <span class="price-value">$1,299 USD</span>
+                            <span class="price-note" data-i18n="per_person">per person</span>
+                        </div>
+                        
+                        <a href="booking.html?program=yoga" class="btn btn-primary" data-i18n="book_now">Book Now</a>
+                    </div>
+                </div>
+
+                <!-- Spa & Relaxation Retreat -->
+                <div class="wellness-package">
+                    <div class="package-image">
+                        <img src="images/BOOST HEALTH AND FITNESS WITH RELAXING MASSAGES!!.jpeg" alt="Spa & Relaxation">
+                        <span class="package-badge" data-i18n="retreat">Retreat</span>
+                    </div>
+                    <div class="package-content">
+                        <h3 data-i18n="spa_relaxation">Spa & Relaxation Retreat</h3>
+                        <p class="package-description" data-i18n="spa_desc">Indulge in luxurious spa treatments using natural Ugandan ingredients and traditional healing techniques. Our professional therapists provide massages, body treatments, and skin therapies in a serene environment surrounded by nature, promoting deep relaxation and physical rejuvenation.</p>
+                        
+                        <div class="program-details">
+                            <h4 data-i18n="includes">Includes:</h4>
+                            <ul>
+                                <li>✓ Traditional massages and spa treatments</li>
+                                <li>✓ Herbal remedies and natural therapies</li>
+                                <li>✓ Sauna and steam bath facilities</li>
+                                <li>✓ Hot springs/mineral bath experiences</li>
+                                <li>✓ Holistic wellness consultations</li>
+                                <li>✓ Organic meals and wellness drinks</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="program-duration">
+                            <span class="duration-label" data-i18n="duration">Duration:</span>
+                            <span class="duration-value">3-5 Days</span>
+                        </div>
+                        
+                        <div class="program-pricing">
+                            <span class="price-label" data-i18n="from">From:</span>
+                            <span class="price-value">$899 USD</span>
+                            <span class="price-note" data-i18n="per_person">per person</span>
+                        </div>
+                        
+                        <a href="booking.html?program=spa" class="btn btn-primary" data-i18n="book_now">Book Now</a>
+                    </div>
+                </div>
+
+                <!-- Nutrition & Detox Retreat -->
+                <div class="wellness-package">
+                    <div class="package-image">
+                        <img src="images/Empowering Leadership Through Wellness_ Movement, Nature, and Clarity.jpeg" alt="Nutrition & Detox">
+                        <span class="package-badge" data-i18n="retreat">Retreat</span>
+                    </div>
+                    <div class="package-content">
+                        <h3 data-i18n="nutrition_detox">Nutrition & Detox Retreat</h3>
+                        <p class="package-description" data-i18n="nutrition_desc">Reset your body and mind through our scientifically-designed nutritional wellness program. Learn about healthy eating, participate in cooking classes featuring local organic ingredients, and enjoy juice cleanses and detox meals prepared by our certified nutritionists to rejuvenate your body from within.</p>
+                        
+                        <div class="program-details">
+                            <h4 data-i18n="includes">Includes:</h4>
+                            <ul>
+                                <li>✓ Personalized nutrition assessments</li>
+                                <li>✓ Organic juice cleanses and detox meals</li>
+                                <li>✓ Cooking classes with local ingredients</li>
+                                <li>✓ Nutritionist consultations</li>
+                                <li>✓ Wellness workshops and education</li>
+                                <li>✓ Herbal tea ceremonies</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="program-duration">
+                            <span class="duration-label" data-i18n="duration">Duration:</span>
+                            <span class="duration-value">5-7 Days</span>
+                        </div>
+                        
+                        <div class="program-pricing">
+                            <span class="price-label" data-i18n="from">From:</span>
+                            <span class="price-value">$1,099 USD</span>
+                            <span class="price-note" data-i18n="per_person">per person</span>
+                        </div>
+                        
+                        <a href="booking.html?program=nutrition" class="btn btn-primary" data-i18n="book_now">Book Now</a>
+                    </div>
+                </div>
+
+                <!-- Mindfulness & Nature Connection -->
+                <div class="wellness-package">
+                    <div class="package-image">
+                        <img src="images/mindfulness-retreat.jpg" alt="Mindfulness & Nature">
+                        <span class="package-badge" data-i18n="retreat">Retreat</span>
+                    </div>
+                    <div class="package-content">
+                        <h3 data-i18n="mindfulness_nature">Mindfulness & Nature Connection</h3>
+                        <p class="package-description" data-i18n="mindfulness_desc">Reconnect with nature through forest bathing, wilderness immersion, and mindfulness practices. This program focuses on present-moment awareness, ecological consciousness, and the healing benefits of spending time in pristine natural environments surrounded by Uganda's diverse ecosystems.</p>
+                        
+                        <div class="program-details">
+                            <h4 data-i18n="includes">Includes:</h4>
+                            <ul>
+                                <li>✓ Forest bathing (Shinrin-yoku) sessions</li>
+                                <li>✓ Guided nature walks and exploration</li>
+                                <li>✓ Mindfulness and awareness workshops</li>
+                                <li>✓ Outdoor meditation practices</li>
+                                <li>✓ Journaling and reflection sessions</li>
+                                <li>✓ Environmental education and nature connection</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="program-duration">
+                            <span class="duration-label" data-i18n="duration">Duration:</span>
+                            <span class="duration-value">4-6 Days</span>
+                        </div>
+                        
+                        <div class="program-pricing">
+                            <span class="price-label" data-i18n="from">From:</span>
+                            <span class="price-value">$899 USD</span>
+                            <span class="price-note" data-i18n="per_person">per person</span>
+                        </div>
+                        
+                        <a href="booking.html?program=mindfulness" class="btn btn-primary" data-i18n="book_now">Book Now</a>
+                    </div>
+                </div>
+
+                <!-- Ayurvedic Wellness Retreat -->
+                <div class="wellness-package">
+                    <div class="package-image">
+                        <img src="images/ayurveda-retreat.jpg" alt="Ayurvedic Wellness">
+                        <span class="package-badge" data-i18n="retreat">Retreat</span>
+                    </div>
+                    <div class="package-content">
+                        <h3 data-i18n="ayurvedic_wellness">Ayurvedic Wellness Retreat</h3>
+                        <p class="package-description" data-i18n="ayurveda_desc">Experience the ancient wisdom of Ayurveda combined with Uganda's natural healing traditions. Our certified Ayurvedic practitioners offer personalized wellness plans including dosha assessments, herbal treatments, therapeutic oils, and dietary guidance based on your unique constitution.</p>
+                        
+                        <div class="program-details">
+                            <h4 data-i18n="includes">Includes:</h4>
+                            <ul>
+                                <li>✓ Dosha assessment and consultation</li>
+                                <li>✓ Abhyanga (oil massage) treatments</li>
+                                <li>✓ Herbal remedies and supplements</li>
+                                <li>✓ Ayurvedic dietary guidance</li>
+                                <li>✓ Pranayama and yoga practice</li>
+                                <li>✓ Personalized wellness plans</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="program-duration">
+                            <span class="duration-label" data-i18n="duration">Duration:</span>
+                            <span class="duration-value">5-7 Days</span>
+                        </div>
+                        
+                        <div class="program-pricing">
+                            <span class="price-label" data-i18n="from">From:</span>
+                            <span class="price-value">$1,399 USD</span>
+                            <span class="price-note" data-i18n="per_person">per person</span>
+                        </div>
+                        
+                        <a href="booking.html?program=ayurveda" class="btn btn-primary" data-i18n="book_now">Book Now</a>
+                    </div>
+                </div>
+
+                <!-- Adventure & Wellness Combo -->
+                <div class="wellness-package">
+                    <div class="package-image">
+                        <img src="images/adventure-wellness.jpg" alt="Adventure & Wellness">
+                        <span class="package-badge" data-i18n="combo">Combo</span>
+                    </div>
+                    <div class="package-content">
+                        <h3 data-i18n="adventure_wellness">Adventure & Wellness Combo</h3>
+                        <p class="package-description" data-i18n="adventure_wellness_desc">The perfect balance of adventure and recovery. Combine thrilling safari experiences or hiking with restorative wellness practices. Days filled with wildlife exploration and outdoor adventure are complemented by evening yoga, spa treatments, and wellness meals for ultimate rejuvenation.</p>
+                        
+                        <div class="program-details">
+                            <h4 data-i18n="includes">Includes:</h4>
+                            <ul>
+                                <li>✓ Safari or hiking adventures</li>
+                                <li>✓ Daily yoga and meditation</li>
+                                <li>✓ Spa treatments and massages</li>
+                                <li>✓ Wellness meals and nutrition</li>
+                                <li>✓ Expert guides and instructors</li>
+                                <li>✓ All activities and equipment</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="program-duration">
+                            <span class="duration-label" data-i18n="duration">Duration:</span>
+                            <span class="duration-value">5-8 Days</span>
+                        </div>
+                        
+                        <div class="program-pricing">
+                            <span class="price-label" data-i18n="from">From:</span>
+                            <span class="price-value">$1,699 USD</span>
+                            <span class="price-note" data-i18n="per_person">per person</span>
+                        </div>
+                        
+                        <a href="booking.html?program=combo" class="btn btn-primary" data-i18n="book_now">Book Now</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Community-Based Wellness -->
+    <section class="community-wellness">
+        <div class="container">
+            <h2 data-i18n="community_wellness_title">Community-Based Wellness Programs</h2>
+            <p class="section-subtitle" data-i18n="community_wellness_desc">Learn from local communities and participate in authentic wellness traditions</p>
+
+            <div class="community-grid">
+                <div class="community-card">
+                    <i class="fas fa-hands-helping"></i>
+                    <h3 data-i18n="traditional_healing">Traditional Healing</h3>
+                    <p data-i18n="traditional_healing_desc">Learn ancient healing practices from local healers and herbalists who have preserved these traditions for generations. Discover the medicinal plants of Uganda and traditional wellness therapies.</p>
+                    <p data-i18n="coming_soon" style="color: #ff6b6b; font-size: 0.9em; margin-top: 10px;"><em>Information available soon</em></p>
+                </div>
+
+                <div class="community-card">
+                    <i class="fas fa-leaf"></i>
+                    <h3 data-i18n="herbal_gardens">Herbal Gardens & Farming</h3>
+                    <p data-i18n="herbal_gardens_desc">Participate in sustainable herbal gardening and learn about medicinal plants grown by local communities. Visit organic farms and learn traditional agricultural practices that support health and wellness.</p>
+                    <p data-i18n="coming_soon" style="color: #ff6b6b; font-size: 0.9em; margin-top: 10px;"><em>Information available soon</em></p>
+                </div>
+
+                <div class="community-card">
+                    <i class="fas fa-utensils"></i>
+                    <h3 data-i18n="cultural_cuisine">Cultural Cuisine Workshops</h3>
+                    <p data-i18n="cultural_cuisine_desc">Learn to prepare authentic Ugandan dishes using traditional ingredients. Understand the nutritional and health benefits of local foods and cooking methods passed down through generations.</p>
+                    <p data-i18n="coming_soon" style="color: #ff6b6b; font-size: 0.9em; margin-top: 10px;"><em>Information available soon</em></p>
+                </div>
+
+                <div class="community-card">
+                    <i class="fas fa-music"></i>
+                    <h3 data-i18n="music_dance_therapy">Music & Dance Therapy</h3>
+                    <p data-i18n="music_dance_therapy_desc">Experience the healing power of traditional Ugandan music and dance. Participate in rhythm sessions and dance workshops that celebrate cultural heritage while promoting physical and mental wellness.</p>
+                    <p data-i18n="coming_soon" style="color: #ff6b6b; font-size: 0.9em; margin-top: 10px;"><em>Information available soon</em></p>
+                </div>
+
+                <div class="community-card">
+                    <i class="fas fa-campground"></i>
+                    <h3 data-i18n="spiritual_retreats">Spiritual & Cultural Retreats</h3>
+                    <p data-i18n="spiritual_retreats_desc">Join authentic spiritual practices and ceremonies with local communities. Learn about spiritual wellness traditions and connect with the cultural heart of Uganda.</p>
+                    <p data-i18n="coming_soon" style="color: #ff6b6b; font-size: 0.9em; margin-top: 10px;"><em>Information available soon</em></p>
+                </div>
+
+                <div class="community-card">
+                    <i class="fas fa-handshake"></i>
+                    <h3 data-i18n="cultural_immersion">Cultural Immersion Programs</h3>
+                    <p data-i18n="cultural_immersion_desc">Stay with local families and experience daily life in Ugandan communities. Participate in cultural activities and traditions that promote holistic wellness through cultural connection and understanding.</p>
+                    <p data-i18n="coming_soon" style="color: #ff6b6b; font-size: 0.9em; margin-top: 10px;"><em>Information available soon</em></p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Wellness Benefits -->
+    <section class="wellness-benefits">
+        <div class="container">
+            <h2 data-i18n="wellness_benefits_title">Benefits of Wellness Tourism with Frera Safaris</h2>
+            <div class="benefits-grid">
+                <div class="benefit-item">
+                    <span class="benefit-number">1</span>
+                    <h4 data-i18n="benefit_physical">Physical Rejuvenation</h4>
+                    <p>Restore energy, improve flexibility, and enhance overall physical health through yoga, spa treatments, and holistic wellness practices.</p>
+                </div>
+                <div class="benefit-item">
+                    <span class="benefit-number">2</span>
+                    <h4 data-i18n="benefit_mental">Mental Clarity</h4>
+                    <p>Reduce stress and anxiety through meditation, mindfulness, and the therapeutic effects of nature immersion in peaceful environments.</p>
+                </div>
+                <div class="benefit-item">
+                    <span class="benefit-number">3</span>
+                    <h4 data-i18n="benefit_emotional">Emotional Balance</h4>
+                    <p>Achieve emotional equilibrium through wellness therapies, guided reflection, and the healing power of natural beauty and community connection.</p>
+                </div>
+                <div class="benefit-item">
+                    <span class="benefit-number">4</span>
+                    <h4 data-i18n="benefit_spiritual">Spiritual Growth</h4>
+                    <p>Deepen your spiritual connection through meditation, yoga, and authentic cultural and spiritual experiences with local communities.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to Action -->
+    <section class="cta-section">
+        <div class="container">
+            <h2 data-i18n="cta_wellness_title">Ready to Transform Your Health & Wellness?</h2>
+            <p data-i18n="cta_wellness_desc">Begin your journey to holistic well-being today</p>
+            <a href="booking.html" class="btn btn-primary btn-large" data-i18n="book_wellness_now">Book Your Wellness Retreat</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>Frera Safaris (U) LTD</h4>
+                    <p data-i18n="footer_desc">Bringing adventure and conservation together for unforgettable experiences</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4 data-i18n="footer_quick_links">Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html" data-i18n="nav_home">Home</a></li>
+                        <li><a href="tours.html" data-i18n="nav_tours">Tours</a></li>
+                        <li><a href="about.html" data-i18n="nav_about">About</a></li>
+                        <li><a href="booking.html" data-i18n="nav_book">Booking</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4 data-i18n="footer_contact">Contact Us</h4>
+                    <p>Email: info@frerasafaris.com</p>
+                    <p>Phone: +256 701 534 428</p>
+                    <p>Address: Jinja, Uganda</p>
+                </div>
+                <div class="footer-section">
+                    <h4 data-i18n="footer_resources">Resources</h4>
+                    <ul>
+                        <li><a href="privacy.html" data-i18n="privacy_policy">Privacy Policy</a></li>
+                        <li><a href="terms.html" data-i18n="terms">Terms & Conditions</a></li>
+                        <li><a href="#" data-i18n="faq">FAQ</a></li>
+                        <li><a href="#" data-i18n="contact">Contact</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p data-i18n="copyright">&copy; 2026 Frera Safaris (U) LTD. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/translations.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title data-i18n="about_title">About Us - Frera Safaris</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <i class="fas fa-mountain"></i>
+                <span>Frera Safaris (U) LTD</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html" data-i18n="nav_home">Home</a></li>
+                <li><a href="tours.html" data-i18n="nav_tours">Tour Packages</a></li>
+                <li><a href="wellness.html" data-i18n="nav_wellness">Wellness Tourism</a></li>
+                <li><a href="about.html" data-i18n="nav_about">About Us</a></li>
+                <li><a href="booking.html" class="btn-book" data-i18n="nav_book">Book Now</a></li>
+            </ul>
+            <div class="language-selector">
+                <select id="languageSelect" onchange="changeLanguage(this.value)">
+                    <option value="en">English</option>
+                    <option value="pt">Português</option>
+                    <option value="es">Español</option>
+                    <option value="nl">Nederlands</option>
+                    <option value="sv">Svenska</option>
+                    <option value="it">Italiano</option>
+                    <option value="de">Deutsch</option>
+                    <option value="fr">Français</option>
+                    <option value="zh">中文</option>
+                    <option value="ar">العربية</option>
+                    <option value="ko">한국어</option>
+                    <option value="ja">日本語</option>
+                </select>
+            </div>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <h1 data-i18n="about_header">About Frera Safaris</h1>
+        <p data-i18n="about_header_desc">Pioneers of Sustainable Adventure Tourism in Uganda</p>
+    </section>
+
+    <!-- Company Story -->
+    <section class="company-story">
+        <div class="container">
+            <div class="story-content">
+                <h2 data-i18n="our_story">Our Story</h2>
+                <p data-i18n="story_para1">Frera Safaris (U) LTD was founded with a singular vision: to create transformative travel experiences that benefit both adventurers and the natural ecosystems they explore. Since our inception, we have been committed to leading the way in sustainable tourism practices that balance visitor experiences with environmental conservation and community development.</p>
+                
+                <p data-i18n="story_para2">Our name, "Frera," reflects our passion for adventure and our deep connection to Uganda's wilderness. Each safari, trek, and wellness retreat we organize is carefully designed to maximize positive impact while creating memories that last a lifetime. We believe that when travelers understand and appreciate Africa's natural wonders, they become advocates for conservation.</p>
+
+                <p data-i18n="story_para3">Today, we are proud to be recognized as one of Uganda's leading sustainable tourism operators, trusted by thousands of international guests and supported by local communities and conservation organizations.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Mission, Vision, Values -->
+    <section class="mission-vision">
+        <div class="container">
+            <div class="mvv-grid">
+                <div class="mvv-card">
+                    <i class="fas fa-bullseye"></i>
+                    <h3 data-i18n="mission">Our Mission</h3>
+                    <p data-i18n="mission_desc">To provide exceptional adventure and wellness tourism experiences while promoting sustainable practices, protecting Uganda's biodiversity, and benefiting local communities through economic empowerment and cultural exchange.</p>
+                </div>
+
+                <div class="mvv-card">
+                    <i class="fas fa-eye"></i>
+                    <h3 data-i18n="vision">Our Vision</h3>
+                    <p data-i18n="vision_desc">To be Africa's leading sustainable tourism operator, recognized for excellence in service, conservation impact, and positive community transformation while inspiring travelers to become lifelong environmental advocates.</p>
+                </div>
+
+                <div class="mvv-card">
+                    <i class="fas fa-heart"></i>
+                    <h3 data-i18n="values">Our Values</h3>
+                    <ul>
+                        <li><strong data-i18n="integrity">Integrity:</strong> Honest, transparent, and ethical in all dealings</li>
+                        <li><strong data-i18n="sustainability">Sustainability:</strong> Environmental stewardship and community respect</li>
+                        <li><strong data-i18n="excellence">Excellence:</strong> Highest standards in service and safety</li>
+                        <li><strong data-i18n="innovation">Innovation:</strong> Continuously improving experiences and practices</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Team Members Section -->
+    <section class="team-section">
+        <div class="container">
+            <h2 data-i18n="team_title">Meet Our Dedicated Team</h2>
+            <p class="section-subtitle" data-i18n="team_subtitle">Expert professionals passionate about creating exceptional travel experiences and sustainable tourism</p>
+
+            <div class="team-grid">
+                <!-- Team Member 1 -->
+                <div class="team-member">
+                    <div class="member-image">
+                        <img src="images/team-member-1.jpg" alt="Team Member">
+                        <div class="member-overlay">
+                            <div class="social-links">
+                                <a href="#"><i class="fab fa-facebook"></i></a>
+                                <a href="#"><i class="fab fa-twitter"></i></a>
+                                <a href="#"><i class="fab fa-linkedin"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="member-info">
+                        <h3>Josephine Mukasa</h3>
+                        <p class="position" data-i18n="ceo">Chief Executive Officer</p>
+                        <p class="bio">With 15+ years in tourism and conservation, Josephine leads Frera Safaris with vision and strategic expertise. Her passion for sustainable development has transformed how Uganda approaches adventure tourism.</p>
+                        <div class="member-skills">
+                            <span class="skill">Leadership</span>
+                            <span class="skill">Conservation</span>
+                            <span class="skill">Strategic Planning</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Team Member 2 -->
+                <div class="team-member">
+                    <div class="member-image">
+                        <img src="images/team-member-2.jpg" alt="Team Member">
+                        <div class="member-overlay">
+                            <div class="social-links">
+                                <a href="#"><i class="fab fa-facebook"></i></a>
+                                <a href="#"><i class="fab fa-twitter"></i></a>
+                                <a href="#"><i class="fab fa-linkedin"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="member-info">
+                        <h3>David Kasirye</h3>
+                        <p class="position" data-i18n="head_guides">Head of Safari Guides</p>
+                        <p class="bio">David brings 20 years of field experience and deep knowledge of Uganda's wildlife. As a certified wildlife expert and passionate educator, he ensures every guest has an unforgettable safari experience.</p>
+                        <div class="member-skills">
+                            <span class="skill">Wildlife Expertise</span>
+                            <span class="skill">Guide Training</span>
+                            <span class="skill">Safety Management</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Team Member 3 -->
+                <div class="team-member">
+                    <div class="member-image">
+                        <img src="images/team-member-3.jpg" alt="Team Member">
+                        <div class="member-overlay">
+                            <div class="social-links">
+                                <a href="#"><i class="fab fa-facebook"></i></a>
+                                <a href="#"><i class="fab fa-twitter"></i></a>
+                                <a href="#"><i class="fab fa-linkedin"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="member-info">
+                        <h3>Angela Namutebi</h3>
+                        <p class="position" data-i18n="operations_director">Director of Operations</p>
+                        <p class="bio">Angela's meticulous attention to detail ensures seamless operations and exceptional guest satisfaction. Her background in hospitality and logistics makes her invaluable to our service excellence.</p>
+                        <div class="member-skills">
+                            <span class="skill">Operations</span>
+                            <span class="skill">Hospitality</span>
+                            <span class="skill">Logistics</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Team Member 4 -->
+                <div class="team-member">
+                    <div class="member-image">
+                        <img src="images/team-member-4.jpg" alt="Team Member">
+                        <div class="member-overlay">
+                            <div class="social-links">
+                                <a href="#"><i class="fab fa-facebook"></i></a>
+                                <a href="#"><i class="fab fa-twitter"></i></a>
+                                <a href="#"><i class="fab fa-linkedin"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="member-info">
+                        <h3>Dr. Richard Okonkwo</h3>
+                        <p class="position" data-i18n="conservation_officer">Conservation & Sustainability Officer</p>
+                        <p class="bio">As an environmental scientist and conservationist, Dr. Okonkwo develops and implements sustainable practices across all our operations, ensuring positive ecological impact.</p>
+                        <div class="member-skills">
+                            <span class="skill">Conservation</span>
+                            <span class="skill">Environmental Science</span>
+                            <span class="skill">Sustainability</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Team Member 5 -->
+                <div class="team-member">
+                    <div class="member-image">
+                        <img src="images/team-member-5.jpg" alt="Team Member">
+                        <div class="member-overlay">
+                            <div class="social-links">
+                                <a href="#"><i class="fab fa-facebook"></i></a>
+                                <a href="#"><i class="fab fa-twitter"></i></a>
+                                <a href="#"><i class="fab fa-linkedin"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="member-info">
+                        <h3>Sarah Okoth</h3>
+                        <p class="position" data-i18n="marketing_director">Director of Marketing & Communications</p>
+                        <p class="bio">Sarah's creative marketing strategies and excellent communication skills have elevated Frera Safaris' brand globally. She is passionate about telling authentic stories of our experiences.</p>
+                        <div class="member-skills">
+                            <span class="skill">Marketing</span>
+                            <span class="skill">Communications</span>
+                            <span class="skill">Digital Strategy</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Team Member 6 -->
+                <div class="team-member">
+                    <div class="member-image">
+                        <img src="images/team-member-6.jpg" alt="Team Member">
+                        <div class="member-overlay">
+                            <div class="social-links">
+                                <a href="#"><i class="fab fa-facebook"></i></a>
+                                <a href="#"><i class="fab fa-twitter"></i></a>
+                                <a href="#"><i class="fab fa-linkedin"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="member-info">
+                        <h3>Moses Luganda</h3>
+                        <p class="position" data-i18n="wellness_director">Wellness & Community Programs Director</p>
+                        <p class="bio">Moses coordinates our wellness tourism initiatives and community-based programs. His commitment to holistic travel experiences and community empowerment drives our social impact agenda.</p>
+                        <div class="member-skills">
+                            <span class="skill">Wellness Programs</span>
+                            <span class="skill">Community Development</span>
+                            <span class="skill">Cultural Exchange</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Awards & Recognition -->
+    <section class="awards-section">
+        <div class="container">
+            <h2 data-i18n="awards_title">Recognition & Awards</h2>
+            <p class="section-subtitle" data-i18n="awards_subtitle">Industry-leading certifications and accolades</p>
+
+            <div class="awards-grid">
+                <div class="award-item">
+                    <i class="fas fa-medal"></i>
+                    <h4>TripAdvisor Certified</h4>
+                    <p>Top-Rated Safari Operator (2022-2026)</p>
+                </div>
+                <div class="award-item">
+                    <i class="fas fa-leaf"></i>
+                    <h4>Sustainable Tourism Award</h4>
+                    <p>Uganda Tourism Board Excellence Award</p>
+                </div>
+                <div class="award-item">
+                    <i class="fas fa-star"></i>
+                    <h4>Best Adventure Company</h4>
+                    <p>East Africa Adventure Tourism Award</p>
+                </div>
+                <div class="award-item">
+                    <i class="fas fa-handshake"></i>
+                    <h4>Community Partner Award</h4>
+                    <p>Association of Uganda Tour Operators</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Community Impact -->
+    <section class="impact-section">
+        <div class="container">
+            <h2 data-i18n="community_impact">Our Community Impact</h2>
+            <div class="impact-stats">
+                <div class="stat-card">
+                    <div class="stat-number">5,000+</div>
+                    <p data-i18n="stat_guests">Happy International Guests</p>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number">150+</div>
+                    <p data-i18n="stat_staff">Local Staff Employed</p>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number">25+</div>
+                    <p data-i18n="stat_communities">Communities Supported</p>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number">$500K+</div>
+                    <p data-i18n="stat_conservation">Conservation Investment</p>
+                </div>
+            </div>
+
+            <div class="impact-content">
+                <h3 data-i18n="commitment_sustainability">Our Commitment to Sustainability</h3>
+                <ul class="impact-list">
+                    <li><strong data-i18n="local_employment">Local Employment:</strong> We employ over 150 Ugandan staff members, providing fair wages and professional development opportunities.</li>
+                    <li><strong data-i18n="conservation_funding">Conservation Funding:</strong> A portion of every booking supports wildlife protection and habitat restoration projects.</li>
+                    <li><strong data-i18n="community_programs">Community Programs:</strong> We partner with 25+ local communities for cultural exchange, education, and economic development.</li>
+                    <li><strong data-i18n="eco_practices">Eco-Friendly Practices:</strong> Our operations minimize carbon footprint through sustainable transportation and accommodations.</li>
+                    <li><strong data-i18n="education_outreach">Education & Outreach:</strong> We provide conservation education to travelers and support environmental awareness in local schools.</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>Frera Safaris (U) LTD</h4>
+                    <p data-i18n="footer_desc">Bringing adventure and conservation together for unforgettable experiences</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4 data-i18n="footer_quick_links">Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html" data-i18n="nav_home">Home</a></li>
+                        <li><a href="tours.html" data-i18n="nav_tours">Tours</a></li>
+                        <li><a href="about.html" data-i18n="nav_about">About</a></li>
+                        <li><a href="booking.html" data-i18n="nav_book">Booking</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4 data-i18n="footer_contact">Contact Us</h4>
+                    <p>Email: info@frerasafaris.com</p>
+                    <p>Phone: +256 701 534 428</p>
+                    <p>Address: Jinja, Uganda</p>
+                </div>
+                <div class="footer-section">
+                    <h4 data-i18n="footer_resources">Resources</h4>
+                    <ul>
+                        <li><a href="privacy.html" data-i18n="privacy_policy">Privacy Policy</a></li>
+                        <li><a href="terms.html" data-i18n="terms">Terms & Conditions</a></li>
+                        <li><a href="#" data-i18n="faq">FAQ</a></li>
+                        <li><a href="#" data-i18n="contact">Contact</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p data-i18n="copyright">&copy; 2026 Frera Safaris (U) LTD. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/translations.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>

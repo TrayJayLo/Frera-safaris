@@ -1,0 +1,637 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title data-i18n="tours_title">Tour Packages - Frera Safaris</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <i class="fas fa-mountain"></i>
+                <span>Frera Safaris (U) LTD</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html" data-i18n="nav_home">Home</a></li>
+                <li><a href="tours.html" data-i18n="nav_tours">Tour Packages</a></li>
+                <li><a href="wellness.html" data-i18n="nav_wellness">Wellness Tourism</a></li>
+                <li><a href="about.html" data-i18n="nav_about">About Us</a></li>
+                <li><a href="booking.html" class="btn-book" data-i18n="nav_book">Book Now</a></li>
+            </ul>
+            <div class="language-selector">
+                <select id="languageSelect" onchange="changeLanguage(this.value)">
+                    <option value="en">English</option>
+                    <option value="pt">Português</option>
+                    <option value="es">Español</option>
+                    <option value="nl">Nederlands</option>
+                    <option value="sv">Svenska</option>
+                    <option value="it">Italiano</option>
+                    <option value="de">Deutsch</option>
+                    <option value="fr">Français</option>
+                    <option value="zh">中文</option>
+                    <option value="ar">العربية</option>
+                    <option value="ko">한국어</option>
+                    <option value="ja">日本語</option>
+                </select>
+            </div>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <h1 data-i18n="tours_header">Explore Our Extraordinary Tours</h1>
+        <p data-i18n="tours_header_desc">Curated adventures across Uganda's most iconic destinations</p>
+    </section>
+
+    <!-- Filters -->
+    <section class="tour-filters">
+        <div class="container">
+            <div class="filter-group">
+                <button class="filter-btn active" onclick="filterTours('all')" data-i18n="filter_all">All Tours</button>
+                <button class="filter-btn" onclick="filterTours('wildlife')" data-i18n="filter_wildlife">Wildlife Safaris</button>
+                <button class="filter-btn" onclick="filterTours('trekking')" data-i18n="filter_trekking">Trekking</button>
+                <button class="filter-btn" onclick="filterTours('water')" data-i18n="filter_water">Water Adventures</button>
+                <button class="filter-btn" onclick="filterTours('community')" data-i18n="filter_community">Community Based</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tours Container -->
+    <section class="tours-container">
+        <div class="container">
+
+            <!-- 1. MURCHISON FALLS -->
+            <article class="tour-package" id="murchison" data-category="wildlife">
+                <div class="tour-header-banner">
+                    <img src="images/2h-media-nRVVbtW2Rjs-unsplash.jpg" alt="Murchison Falls National Park">
+                    <div class="tour-header-overlay">
+                        <h2>Murchison Falls National Park</h2>
+                        <p class="duration" data-i18n="duration">3 Days 2 Nights</p>
+                    </div>
+                </div>
+
+                <div class="tour-content">
+                    <div class="tour-intro">
+                        <p data-i18n="murchison_intro">Witness the raw power of Uganda's most magnificent waterfall where the Nile River plunges 45 meters through a narrow rocky gorge. Murchison Falls National Park offers exceptional wildlife viewing opportunities with abundant elephants, lions, buffalo, and over 450 bird species. This awe-inspiring destination combines dramatic landscapes with thrilling safari experiences.</p>
+                    </div>
+
+                    <div class="tour-details">
+                        <div class="detail-section">
+                            <h3 data-i18n="what_included">What's Included</h3>
+                            <div class="inclusions-grid">
+                                <div class="inclusion-item">
+                                    <i class="fas fa-car"></i>
+                                    <h4 data-i18n="transport">Transport</h4>
+                                    <p>4x4 Safari Vehicle with open roof for optimal wildlife viewing and photography</p>
+                                </div>
+                                <div class="inclusion-item">
+                                    <i class="fas fa-utensils"></i>
+                                    <h4 data-i18n="meals">Meals & Refreshments</h4>
+                                    <p>All meals (breakfast, lunch, dinner), packed snacks, and bottled water daily</p>
+                                </div>
+                                <div class="inclusion-item">
+                                    <i class="fas fa-bed"></i>
+                                    <h4 data-i18n="accommodation">Accommodation</h4>
+                                    <p>Mid-range lodge accommodation with private en-suite bathrooms and scenic views</p>
+                                </div>
+                                <div class="inclusion-item">
+                                    <i class="fas fa-ticket-alt"></i>
+                                    <h4 data-i18n="entry_fees">Sightseeing Fees</h4>
+                                    <p>All national park entry fees and guide services throughout the tour</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="detail-section">
+                            <h3 data-i18n="activities">Activities Included</h3>
+                            <div class="activities-list">
+                                <div class="activity-item">
+                                    <span class="activity-icon">🦁</span>
+                                    <h4 data-i18n="game_drive">Game Drives</h4>
+                                    <p>Early morning and afternoon game drives to spot lions, elephants, buffalo, giraffes, and antelope species</p>
+                                </div>
+                                <div class="activity-item">
+                                    <span class="activity-icon">🚤</span>
+                                    <h4 data-i18n="boat_cruise">Boat Cruise on the Nile</h4>
+                                    <p>Scenic river cruise below Murchison Falls to observe hippos, crocodiles, and numerous bird species</p>
+                                </div>
+                                <div class="activity-item">
+                                    <span class="activity-icon">🥾</span>
+                                    <h4 data-i18n="nature_walk">Nature Walks</h4>
+                                    <p>Guided nature walks through different habitats to experience the ecosystem up close</p>
+                                </div>
+                                <div class="activity-item">
+                                    <span class="activity-icon">📷</span>
+                                    <h4 data-i18n="photography">Photography Sessions</h4>
+                                    <p>Dedicated photography stops for capturing stunning wildlife and landscape moments</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="detail-section">
+                            <h3 data-i18n="tour_highlights">Highlights</h3>
+                            <ul class="highlights-list">
+                                <li>✓ Witness the dramatic Murchison Falls waterfall cascade</li>
+                                <li>✓ Exceptional wildlife viewing opportunities with abundant megafauna</li>
+                                <li>✓ Over 450 bird species for avid birdwatchers</li>
+                                <li>✓ Nile River boat cruises with close wildlife encounters</li>
+                                <li>✓ Beautiful sunset views over the Nile</li>
+                            </ul>
+                        </div>
+
+                        <div class="tour-pricing">
+                            <h3 data-i18n="pricing">Pricing</h3>
+                            <div class="price-card">
+                                <p class="price" data-i18n="from">From:</p>
+                                <p class="amount">850,000 Ugx EAC</p>
+                                <p class="amount">$550 USD FNR</p>
+                                <p class="per-person" data-i18n="per_person">per person</p>
+                                <a href="booking.html?tour=murchison" class="btn btn-primary" data-i18n="book_now">Book Now</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </article>
+
+            <!-- 2. QUEEN ELIZABETH NATIONAL PARK -->
+            <article class="tour-package" id="queen" data-category="wildlife">
+                <div class="tour-header-banner">
+                    <img src="images/wolfgang-hasselmann-7COocBblpyE-unsplash.jpg" alt="Queen Elizabeth National Park">
+                    <div class="tour-header-overlay">
+                        <h2>Queen Elizabeth National Park</h2>
+                        <p class="duration" data-i18n="duration">3-4 Days</p>
+                    </div>
+                </div>
+
+                <div class="tour-content">
+                    <div class="tour-intro">
+                        <p data-i18n="queen_intro">Queen Elizabeth National Park is Africa's most biodiverse national park, featuring the iconic tree-climbing lions of the Ishasha sector, vast savanna grasslands, and pristine crater lakes. Home to over 95 mammal species and 600 bird species, this stunning park offers incredible wildlife viewing and stunning landscapes that showcase Uganda's natural treasure.</p>
+                    </div>
+
+                    <div class="tour-details">
+                        <div class="detail-section">
+                            <h3 data-i18n="what_included">What's Included</h3>
+                            <div class="inclusions-grid">
+                                <div class="inclusion-item">
+                                    <i class="fas fa-car"></i>
+                                    <h4 data-i18n="transport">Transport</h4>
+                                    <p>4x4 Safari Vehicle with experienced driver and expert guides throughout the park</p>
+                                </div>
+                                <div class="inclusion-item">
+                                    <i class="fas fa-utensils"></i>
+                                    <h4 data-i18n="meals">Meals & Refreshments</h4>
+                                    <p>Full board meals including traditional Ugandan cuisine and international options</p>
+                                </div>
+                                <div class="inclusion-item">
+                                    <i class="fas fa-bed"></i>
+                                    <h4 data-i18n="accommodation">Accommodation</h4>
+                                    <p>Comfortable mid-range or luxury lodge options with amenities and park views</p>
+                                </div>
+                                <div class="inclusion-item">
+                                    <i class="fas fa-ticket-alt"></i>
+                                    <h4 data-i18n="entry_fees">Sightseeing Fees</h4>
+                                    <p>All park entry permits, guide fees, and activity costs included</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="detail-section">
+                            <h3 data-i18n="activities">Activities Included</h3>
+                            <div class="activities-list">
+                                <div class="activity-item">
+                                    <span class="activity-icon">🦁</span>
+                                    <h4 data-i18n="game_drive">Game Drives</h4>
+                                    <p>Multiple game drives in Kasenyi Plains and Ishasha sector to see lions, buffalo, leopards, and diverse antelope species</p>
+                                </div>
+                                <div class="activity-item">
+                                    <span class="activity-icon">🚤</span>
+                                    <h4 data-i18n="boat_cruise">Kazinga Channel Boat Cruise</h4>
+                                    <p>Scenic cruise along Kazinga Channel to observe hippos, water birds, and elephants along the shore</p>
+                                </div>
+                                <div class="activity-item">
+                                    <span class="activity-icon">🥾</span>
+                                    <h4 data-i18n="nature_walk">Crater Lake Walks</h4>
+                                    <p>Guided walks around pristine crater lakes with birdwatching opportunities and scenic viewpoints</p>
+                                </div>
+                                <div class="activity-item">
+                                    <span class="activity-icon">🌄</span>
+                                    <h4 data-i18n="tree_climbing_lion">Tree-Climbing Lion Safari</h4>
+                                    <p>Specialized game drives in Ishasha to spot the famous tree-climbing lions unique to this region</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="detail-section">
+                            <h3 data-i18n="tour_highlights">Highlights</h3>
+                            <ul class="highlights-list">
+                                <li>✓ Spot the rare tree-climbing lions of the Ishasha sector</li>
+                                <li>✓ 95+ mammal species including lions, leopards, buffalo, and hippos</li>
+                                <li>✓ Kazinga Channel with hippo and elephant viewing opportunities</li>
+                                <li>✓ Over 600 bird species for birdwatching enthusiasts</li>
+                                <li>✓ Stunning crater lakes and volcanic landscapes</li>
+                            </ul>
+                        </div>
+
+                        <div class="tour-pricing">
+                            <h3 data-i18n="pricing">Pricing</h3>
+                            <div class="price-card">
+                                <p class="price" data-i18n="from">From:</p>
+                                <p class="amount">1,200,000 Ugx EAC</p>
+                                <p class="amount">$700 USD FNR</p>
+                                <p class="per-person" data-i18n="per_person">per person</p>
+                                <a href="booking.html?tour=queen" class="btn btn-primary" data-i18n="book_now">Book Now</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </article>
+
+            <!-- 3. BWINDI IMPENETRABLE FOREST -->
+            <article class="tour-package" id="bwindi" data-category="trekking">
+                <div class="tour-header-banner">
+                    <img src="images/leila-boujnane-qSSAO8Rn6ic-unsplash.jpg" alt="Bwindi Impenetrable Forest">
+                    <div class="tour-header-overlay">
+                        <h2>Bwindi Impenetrable Forest & Lake Mburo National Park</h2>
+                        <p class="duration" data-i18n="duration">4 Days 3 Nights</p>
+                    </div>
+                </div>
+
+                <div class="tour-content">
+                    <div class="tour-intro">
+                        <p data-i18n="bwindi_intro">Experience one of the world's most remarkable wildlife encounters in Bwindi Impenetrable Forest, home to nearly half of the world's remaining mountain gorillas. Explore the wild beauty of Bwindi Impenetrable National Park and Lake Mburo National Park on an unforgettable Ugandan safari adventure</p>
+                    </div>
+
+                    <div class="tour-details">
+                        <div class="detail-section">
+                            <h3 data-i18n="what_included">What's Included</h3>
+                            <div class="inclusions-grid">
+                                <div class="inclusion-item">
+                                    <i class="fas fa-car"></i>
+                                    <h4 data-i18n="transport">Transport</h4>
+                                    <p>4x4 vehicle transfers, porters for trekking support, and hiking equipment as needed</p>
+                                </div>
+                                <div class="inclusion-item">
+                                    <i class="fas fa-utensils"></i>
+                                    <h4 data-i18n="meals">Meals & Refreshments</h4>
+                                    <p>All meals prepared fresh daily, high-energy snacks for trekking, hot beverages, and purified water</p>
+                                </div>
+                                <div class="inclusion-item">
+                                    <i class="fas fa-bed"></i>
+                                    <h4 data-i18n="accommodation">Accommodation</h4>
+                                    <p>Comfortable eco-lodge accommodation with hot showers and warm bedding for recovery</p>
+                                </div>
+                                <div class="inclusion-item">
+                                    <i class="fas fa-ticket-alt"></i>
+                                    <h4 data-i18n="entry_fees">Sightseeing Fees</h4>
+                                    <p>Gorilla trekking permit ($700/person), park entry, and expert tracker services</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="detail-section">
+                            <h3 data-i18n="activities">Activities Included</h3>
+                            <div class="activities-list">
+                                <div class="activity-item">
+                                    <span class="activity-icon">🦍</span>
+                                    <h4 data-i18n="gorilla_trekking">Gorilla Trekking</h4>
+                                    <p>Guided treks through pristine forest to locate and spend an hour observing habituated mountain gorilla families in their natural behavior</p>
+                                </div>
+                                <div class="activity-item">
+                                    <span class="activity-icon">🥾</span>
+                                    <h4 data-i18n="nature_walk">Nature Walks</h4>
+                                    <p>Guided rainforest walks to discover diverse flora, fauna, birds, and smaller primates like colobus monkeys</p>
+                                </div>
+                                <div class="activity-item">
+                                    <span class="activity-icon">🌿</span>
+                                    <h4 data-i18n="forest_exploration">Forest Exploration</h4>
+                                    <p>Explore different forest zones at your own pace with experienced naturalist guides providing in-depth ecological knowledge</p>
+                                </div>
+                                <div class="activity-item">
+                                    <span class="activity-icon">📷</span>
+                                    <h4 data-i18n="photography">Wildlife Photography</h4>
+                                    <p>Dedicated sessions for capturing the majesty of mountain gorillas and lush forest canopy photography</p>
+                                </div>
+                                 <div class="activity-item">
+                                    <span class="activity-icon">🦓</span>
+                                    <h4 data-i18n="game_drive">Game Drives</h4>
+                                    <p>Morning and evening game drives to spot zebras, impalas, buffalo, hyenas, and occasional leopards</p>
+                                </div>
+                                <div class="activity-item">
+                                    <span class="activity-icon">🚤</span>
+                                    <h4 data-i18n="lake_cruise">Lake Cruise</h4>
+                                    <p>Scenic boat tour on Lake Mburo to observe hippos, water birds, and enjoy sunset views</p>
+                                </div>
+                                <div class="activity-item">
+                                    <span class="activity-icon">🥾</span>
+                                    <h4 data-i18n="walking_safari">Walking Safari</h4>
+                                    <p>Guided nature walks to explore different habitats and get closer to smaller wildlife and bird species</p>
+                                </div>
+                                <div class="activity-item">
+                                    <span class="activity-icon">🎣</span>
+                                    <h4 data-i18n="fishing">Fishing Experience</h4>
+                                    <p>Optional traditional fishing experience with local fishermen on Lake Mburo</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="detail-section">
+                            <h3 data-i18n="tour_highlights">Highlights</h3>
+                            <ul class="highlights-list">
+                                <li>✓ Face-to-face encounters with mountain gorillas</li>
+                                <li>✓ Trek through ancient rainforests with exceptional biodiversity</li>
+                                <li>✓ Expert guides with deep knowledge of gorilla behavior and ecology</li>
+                                <li>✓ Contribute directly to gorilla conservation through permit fees</li>
+                                <li>✓ Experience pristine nature and profound wildlife encounters</li>
+                                <li>✓ Scenic lake cruises with abundant wildlife viewing</li>
+                                <li>✓ Zebras, impalas, buffalo, and hippo encounters</li>
+                                <li>✓ Excellent birdwatching with 350+ bird species</li>
+                                <li>✓ Walking safaris for intimate wildlife encounters</li>
+                            </ul>
+                        </div>
+
+                        <div class="tour-pricing">
+                            <h3 data-i18n="pricing">Pricing</h3>
+                            <div class="price-card">
+                                <p class="price" data-i18n="from">From:</p>
+                                <p class="amount">$800 USD</p>
+                                 <p class="amount">$1,800 USD</p>
+                                <p class="per-person" data-i18n="per_person">per person (including gorilla permit)</p>
+                                <a href="booking.html?tour=bwindi" class="btn btn-primary" data-i18n="book_now">Book Now</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </article>
+
+            <!-- 5. JINJA ADVENTURE TOUR -->
+            <article class="tour-package" id="jinja" data-category="water">
+                <div class="tour-header-banner">
+                    <img src="images/filip-mroz-zK049OFP4uI-unsplash.jpg" alt="Jinja Adventure">
+                    <div class="tour-header-overlay">
+                        <h2>Jinja Adventure</h2>
+                        <p class="duration" data-i18n="duration">2-3 Days</p>
+                    </div>
+                </div>
+
+                <div class="tour-content">
+                    <div class="tour-intro">
+                        <p data-i18n="jinja_intro">Experience the adrenaline rush at Jinja, the adventure capital of Uganda. Located at the source of the world's longest river - the Nile - Jinja offers world-class white-water rafting, bungee jumping, kayaking, and zipline adventures. Perfect for thrill-seekers and adventure enthusiasts, Jinja combines heart-pounding activities with authentic Ugandan culture and stunning riverside scenery.</p>
+                    </div>
+
+                    <div class="tour-details">
+                        <div class="detail-section">
+                            <h3 data-i18n="what_included">What's Included</h3>
+                            <div class="inclusions-grid">
+                                <div class="inclusion-item">
+                                    <i class="fas fa-car"></i>
+                                    <h4 data-i18n="transport">Transport</h4>
+                                    <p>Transfer from Kampala to Jinja, all activity transportation and equipment rental</p>
+                                </div>
+                                <div class="inclusion-item">
+                                    <i class="fas fa-utensils"></i>
+                                    <h4 data-i18n="meals">Meals & Refreshments</h4>
+                                    <p>Daily breakfast, lunch, dinner, and refreshments including post-activity meals</p>
+                                </div>
+                                <div class="inclusion-item">
+                                    <i class="fas fa-bed"></i>
+                                    <h4 data-i18n="accommodation">Accommodation</h4>
+                                    <p>Comfortable riverside lodge or hotel with modern facilities and Nile views</p>
+                                </div>
+                                <div class="inclusion-item">
+                                    <i class="fas fa-ticket-alt"></i>
+                                    <h4 data-i18n="entry_fees">Activity Fees</h4>
+                                    <p>All activity costs, professional guide services, and safety equipment included</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="detail-section">
+                            <h3 data-i18n="activities">Activities Included</h3>
+                            <div class="activities-list">
+                                <div class="activity-item">
+                                    <span class="activity-icon">🏄</span>
+                                    <h4 data-i18n="white_water_rafting">White-Water Rafting</h4>
+                                    <p>Thrilling rapids on the Nile River with professional guides and safety equipment - suitable for various skill levels</p>
+                                </div>
+                                <div class="activity-item">
+                                    <span class="activity-icon">🪂</span>
+                                    <h4 data-i18n="bungee_jumping">Bungee Jumping</h4>
+                                    <p>Leap from Jinja Bridge over the mighty Nile River in this ultimate adrenaline adventure experience</p>
+                                </div>
+                                <div class="activity-item">
+                                    <span class="activity-icon">🚣</span>
+                                    <h4 data-i18n="kayaking">Kayaking & Canoeing</h4>
+                                    <p>Peaceful paddling on calm sections of the Nile with stunning sunrise or sunset views</p>
+                                </div>
+                                <div class="activity-item">
+                                    <span class="activity-icon">🪂</span>
+                                    <h4 data-i18n="zip_lining">Zipline Adventure</h4>
+                                    <p>Soar through the air above the Nile gorge for panoramic views and thrilling moments</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="detail-section">
+                            <h3 data-i18n="tour_highlights">Highlights</h3>
+                            <ul class="highlights-list">
+                                <li>✓ White-water rafting on the Nile's exciting rapids</li>
+                                <li>✓ Bungee jumping from the iconic Jinja Bridge</li>
+                                <li>✓ Kayaking on the source of the Nile River</li>
+                                <li>✓ Zipline over the spectacular Nile gorge</li>
+                                <li>✓ Experience Uganda's adventure capital with professional safety standards</li>
+                            </ul>
+                        </div>
+
+                        <div class="tour-pricing">
+                            <h3 data-i18n="pricing">Pricing</h3>
+                            <div class="price-card">
+                                <p class="price" data-i18n="from">From:</p>
+                                <p class="amount">$899 USD</p>
+                                <p class="per-person" data-i18n="per_person">per person</p>
+                                <a href="booking.html?tour=jinja" class="btn btn-primary" data-i18n="book_now">Book Now</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </article>
+
+            <!-- 6. HIKING TOURS - RWENZORI MOUNTAINS -->
+            <article class="tour-package" id="hiking" data-category="trekking">
+                <div class="tour-header-banner">
+                    <img src="images/rwenzori-banner.jpg" alt="Rwenzori Mountains">
+                    <div class="tour-header-overlay">
+                        <h2>Rwenzori Mountains Hiking</h2>
+                        <p class="duration" data-i18n="duration">5-6 Days</p>
+                    </div>
+                </div>
+
+                <div class="tour-content">
+                    <div class="tour-intro">
+                        <p data-i18n="hiking_intro">Challenge yourself with a trek through the legendary Rwenzori Mountains, Africa's third-highest mountain range. Navigate through diverse ecosystems from lush rainforests to alpine meadows, glacial lakes, and snow-capped peaks. This transformative mountain adventure offers breathtaking vistas, unique flora and fauna, and an incredible sense of accomplishment as you summit Margherita Peak at 5,109 meters.</p>
+                    </div>
+
+                    <div class="tour-details">
+                        <div class="detail-section">
+                            <h3 data-i18n="what_included">What's Included</h3>
+                            <div class="inclusions-grid">
+                                <div class="inclusion-item">
+                                    <i class="fas fa-car"></i>
+                                    <h4 data-i18n="transport">Transport</h4>
+                                    <p>Vehicle transfers, porter and guide services, mountain camping equipment, and tents</p>
+                                </div>
+                                <div class="inclusion-item">
+                                    <i class="fas fa-utensils"></i>
+                                    <h4 data-i18n="meals">Meals & Refreshments</h4>
+                                    <p>High-altitude meals, energy-rich snacks, hot beverages, and purified water throughout the trek</p>
+                                </div>
+                                <div class="inclusion-item">
+                                    <i class="fas fa-bed"></i>
+                                    <h4 data-i18n="accommodation">Accommodation</h4>
+                                    <p>Mountain huts and camping accommodation with sleeping bags and thermal mats provided</p>
+                                </div>
+                                <div class="inclusion-item">
+                                    <i class="fas fa-ticket-alt"></i>
+                                    <h4 data-i18n="entry_fees">Sightseeing Fees</h4>
+                                    <p>Park permit, guide fees, and all equipment rental included in the package</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="detail-section">
+                            <h3 data-i18n="activities">Activities Included</h3>
+                            <div class="activities-list">
+                                <div class="activity-item">
+                                    <span class="activity-icon">⛏️</span>
+                                    <h4 data-i18n="mountain_trekking">Mountain Trekking</h4>
+                                    <p>Multi-day trek through diverse mountain ecosystems with experienced mountaineering guides</p>
+                                </div>
+                                <div class="activity-item">
+                                    <span class="activity-icon">🏔️</span>
+                                    <h4 data-i18n="peak_summit">Peak Summit Attempts</h4>
+                                    <p>Guided ascent to Margherita Peak with technical mountain climbing instruction as needed</p>
+                                </div>
+                                <div class="activity-item">
+                                    <span class="activity-icon">📸</span>
+                                    <h4 data-i18n="mountain_photography">Mountain Photography</h4>
+                                    <p>Spectacular photo opportunities of alpine landscapes, glaciers, and panoramic mountain vistas</p>
+                                </div>
+                                <div class="activity-item">
+                                    <span class="activity-icon">🌿</span>
+                                    <h4 data-i18n="ecosystem_exploration">Ecosystem Exploration</h4>
+                                    <p>Learn about unique alpine and subalpine flora, fauna, and geological formations from expert guides</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="detail-section">
+                            <h3 data-i18n="tour_highlights">Highlights</h3>
+                            <ul class="highlights-list">
+                                <li>✓ Trek to the summit of Margherita Peak (5,109m)</li>
+                                <li>✓ Experience diverse ecosystems from rainforest to alpine zones</li>
+                                <li>✓ Encounter unique mountain flora and fauna</li>
+                                <li>✓ Glacial lakes and panoramic mountain vistas</li>
+                                <li>✓ Expert mountaineering guidance for safety and success</li>
+                            </ul>
+                        </div>
+
+                        <div class="tour-pricing">
+                            <h3 data-i18n="pricing">Pricing</h3>
+                            <div class="price-card">
+                                <p class="price" data-i18n="from">From:</p>
+                                <p class="amount">$1,799 USD</p>
+                                <p class="per-person" data-i18n="per_person">per person</p>
+                                <a href="booking.html?tour=hiking" class="btn btn-primary" data-i18n="book_now">Book Now</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </article>
+
+        </div>
+    </section>
+
+    <!-- Call to Action -->
+    <section class="cta-section">
+        <div class="container">
+            <h2 data-i18n="cta_title">Ready for Your African Adventure?</h2>
+            <p data-i18n="cta_desc">Contact us today to customize your perfect itinerary</p>
+            <a href="booking.html" class="btn btn-primary btn-large" data-i18n="start_booking">Start Your Booking</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>Frera Safaris (U) LTD</h4>
+                    <p data-i18n="footer_desc">Bringing adventure and conservation together for unforgettable experiences</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4 data-i18n="footer_quick_links">Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html" data-i18n="nav_home">Home</a></li>
+                        <li><a href="tours.html" data-i18n="nav_tours">Tours</a></li>
+                        <li><a href="about.html" data-i18n="nav_about">About</a></li>
+                        <li><a href="booking.html" data-i18n="nav_book">Booking</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4 data-i18n="footer_contact">Contact Us</h4>
+                    <p>Email: info@frerasafaris.com</p>
+                    <p>Phone: +256 701 534 428</p>
+                    <p>Address: Jinja, Uganda</p>
+                </div>
+                <div class="footer-section">
+                    <h4 data-i18n="footer_resources">Resources</h4>
+                    <ul>
+                        <li><a href="privacy.html" data-i18n="privacy_policy">Privacy Policy</a></li>
+                        <li><a href="terms.html" data-i18n="terms">Terms & Conditions</a></li>
+                        <li><a href="#" data-i18n="faq">FAQ</a></li>
+                        <li><a href="#" data-i18n="contact">Contact</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p data-i18n="copyright">&copy; 2026 Frera Safaris (U) LTD. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/translations.js"></script>
+    <script src="js/script.js"></script>
+    <script>
+        function filterTours(category) {
+            const tours = document.querySelectorAll('.tour-package');
+            const buttons = document.querySelectorAll('.filter-btn');
+
+            buttons.forEach(btn => btn.classList.remove('active'));
+            event.target.classList.add('active');
+
+            tours.forEach(tour => {
+                if (category === 'all' || tour.dataset.category === category) {
+                    tour.style.display = 'block';
+                } else {
+                    tour.style.display = 'none';
+                }
+            });
+        }
+    </script>
+</body>
+</html>

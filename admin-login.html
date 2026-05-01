@@ -1,0 +1,476 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Login - Frera Safaris</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Product+Sans:wght@400;500;700&display=swap">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script src="https://accounts.google.com/gsi/client" async defer></script>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Product Sans', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #2ecc71 0%, #27ae60 100%);
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+        }
+
+        .login-container {
+            background: white;
+            border-radius: 8px;
+            box-shadow: 0 10px 50px rgba(0, 0, 0, 0.3);
+            width: 100%;
+            max-width: 500px;
+            padding: 40px;
+            animation: slideUp 0.5s ease;
+        }
+
+        @keyframes slideUp {
+            from {
+                transform: translateY(50px);
+                opacity: 0;
+            }
+            to {
+                transform: translateY(0);
+                opacity: 1;
+            }
+        }
+
+        .login-header {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        .login-header h1 {
+            font-size: 2rem;
+            color: #2c3e50;
+            margin-bottom: 10px;
+        }
+
+        .login-header p {
+            color: #666;
+            font-size: 0.95rem;
+        }
+
+        .login-icon {
+            font-size: 3rem;
+            color: #2ecc71;
+            margin-bottom: 15px;
+        }
+
+        .divider {
+            display: flex;
+            align-items: center;
+            margin: 30px 0;
+        }
+
+        .divider::before,
+        .divider::after {
+            content: '';
+            flex: 1;
+            height: 1px;
+            background-color: #ddd;
+        }
+
+        .divider span {
+            padding: 0 15px;
+            color: #999;
+            font-size: 0.9rem;
+        }
+
+        .google-button-container {
+            display: flex;
+            justify-content: center;
+            margin-bottom: 20px;
+        }
+
+        .google-signin-button {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            background-color: white;
+            color: #1f2937;
+            border: 1px solid #d1d5db;
+            border-radius: 4px;
+            padding: 12px 24px;
+            font-family: 'Product Sans', sans-serif;
+            font-size: 1rem;
+            font-weight: 500;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            text-decoration: none;
+            min-width: 200px;
+        }
+
+        .google-signin-button:hover {
+            background-color: #f9fafb;
+            border-color: #9ca3af;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+        }
+
+        .google-signin-button i {
+            margin-right: 8px;
+            font-size: 1.1rem;
+            color: #4285f4;
+        }
+
+        .error-message {
+            background-color: #ffebee;
+            color: #c62828;
+            padding: 12px;
+            border-radius: 4px;
+            margin-bottom: 20px;
+            display: none;
+            border-left: 4px solid #c62828;
+            animation: slideDown 0.3s ease;
+        }
+
+        .success-message {
+            background-color: #e8f5e9;
+            color: #2e7d32;
+            padding: 12px;
+            border-radius: 4px;
+            margin-bottom: 20px;
+            display: none;
+            border-left: 4px solid #4caf50;
+            animation: slideDown 0.3s ease;
+        }
+
+        @keyframes slideDown {
+            from {
+                transform: translateY(-10px);
+                opacity: 0;
+            }
+            to {
+                transform: translateY(0);
+                opacity: 1;
+            }
+        }
+
+        .loading {
+            display: none;
+            text-align: center;
+            padding: 20px;
+        }
+
+        .loading.show {
+            display: block;
+        }
+
+        .spinner {
+            border: 4px solid #f3f3f3;
+            border-top: 4px solid #2ecc71;
+            border-radius: 50%;
+            width: 40px;
+            height: 40px;
+            animation: spin 1s linear infinite;
+            margin: 0 auto 10px;
+        }
+
+        @keyframes spin {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+
+        .info-box {
+            background-color: #f0f7ff;
+            border-left: 4px solid #3498db;
+            padding: 15px;
+            margin-top: 20px;
+            border-radius: 4px;
+            font-size: 0.85rem;
+        }
+
+        .info-box p {
+            margin-bottom: 8px;
+            color: #2c3e50;
+        }
+
+        .info-box strong {
+            color: #2ecc71;
+        }
+
+        .security-note {
+            background-color: #fff3cd;
+            border-left: 4px solid #ffc107;
+            padding: 12px;
+            margin-top: 20px;
+            border-radius: 4px;
+            font-size: 0.85rem;
+            color: #856404;
+        }
+
+        input[type="email"] {
+            width: 100%;
+            padding: 12px 15px;
+            border: 2px solid #ecf0f1;
+            border-radius: 4px;
+            font-family: 'Product Sans', sans-serif;
+            font-size: 1rem;
+            transition: all 0.3s ease;
+        }
+
+        input[type="email"]:focus {
+            outline: none;
+            border-color: #2ecc71;
+            box-shadow: 0 0 0 3px rgba(46, 204, 113, 0.1);
+        }
+
+        #emailLoginForm button {
+            width: 100%;
+            padding: 12px;
+            background: linear-gradient(135deg, #2ecc71 0%, #27ae60 100%);
+            color: white;
+            border: none;
+            border-radius: 4px;
+            font-size: 1rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            margin-bottom: 10px;
+        }
+
+        #emailLoginForm button:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 5px 20px rgba(46, 204, 113, 0.4);
+        }
+
+        @media (max-width: 600px) {
+            .login-container {
+                padding: 30px 20px;
+            }
+
+            .login-header h1 {
+                font-size: 1.5rem;
+            }
+
+            .login-icon {
+                font-size: 2.5rem;
+            }
+
+            .google-signin-button {
+                min-width: auto;
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="login-container">
+        <div class="login-header">
+            <div class="login-icon">
+                <i class="fas fa-shield-alt"></i>
+            </div>
+            <h1>Admin Portal</h1>
+            <p>Frera Safaris Management System</p>
+        </div>
+
+        <div id="errorMessage" class="error-message">
+            <i class="fas fa-exclamation-circle"></i>
+            <span id="errorText"></span>
+        </div>
+
+        <div id="successMessage" class="success-message">
+            <i class="fas fa-check-circle"></i>
+            <span id="successText"></span>
+        </div>
+
+        <div id="loadingDiv" class="loading">
+            <div class="spinner"></div>
+            <p>Authenticating with Google...</p>
+        </div>
+
+        <div id="loginContent">
+            <div class="divider">
+                <span>Sign in to your account</span>
+            </div>
+
+            <div class="google-button-container">
+                <div id="g_id_onload"
+                     data-client_id="53102009738-pafj6gcluv52d9ta979k4sfuo57orcqd.apps.googleusercontent.com"
+                     data-callback="handleCredentialResponse"
+                     data-auto_prompt="false">
+                </div>
+                <div class="g_id_signin" data-type="standard"></div>
+            </div>
+
+            <div class="divider">
+                <span>or continue with email</span>
+            </div>
+
+            <form id="emailLoginForm">
+                <div style="margin-bottom: 20px;">
+                    <label style="display: block; font-weight: 600; color: #2c3e50; margin-bottom: 8px; font-size: 0.95rem;">
+                        Admin Email
+                    </label>
+                    <input 
+                        type="email" 
+                        id="adminEmail" 
+                        name="adminEmail"
+                        placeholder="Enter your registered admin email"
+                        required
+                    >
+                </div>
+
+                <button type="submit">
+                    <i class="fas fa-envelope" style="margin-right: 8px;"></i>
+                    Send Magic Link
+                </button>
+            </form>
+
+            <div class="info-box">
+                <p><strong>🔒 Secure Authentication:</strong></p>
+                <p>This admin panel uses Google OAuth 2.0 for secure authentication. Only authorized users with registered admin accounts can access the dashboard.</p>
+                <p style="margin-bottom: 0; margin-top: 10px; font-size: 0.8rem;">
+                    📧 Contact your administrator to be added to the authorized admin list.
+                </p>
+            </div>
+
+            <div class="security-note">
+                <i class="fas fa-lock"></i> <strong>Security:</strong> Your login credentials are never stored or shared. We only authenticate through Google's secure servers.
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Replace this with your actual Google Client ID from Google Cloud Console
+        const GOOGLE_CLIENT_ID = '53102009738-pafj6gcluv52d9ta979k4sfuo57orcqd.apps.googleusercontent.com';
+        
+        // Backend API URL
+        const API_URL = localStorage.getItem('apiUrl') || window.location.origin;
+
+        // Check if user is already logged in
+        window.addEventListener('load', function() {
+            const adminToken = localStorage.getItem('adminToken');
+            const tokenExpiry = localStorage.getItem('tokenExpiry');
+            
+            if (adminToken && tokenExpiry && new Date().getTime() < parseInt(tokenExpiry)) {
+                // Token is still valid, redirect to admin
+                window.location.href = '/admin.html';
+            }
+        });
+
+        // Handle Google Sign-In response
+        function handleCredentialResponse(response) {
+            showLoading(true);
+            
+            // Send token to backend for verification
+            fetch(`${API_URL}/api/auth/google`, {
+                method: 'POST',
+                headers: {
+                    'Content-Type': 'application/json'
+                },
+                body: JSON.stringify({
+                    idToken: response.credential
+                })
+            })
+            .then(res => res.json())
+            .then(data => {
+                if (data.success) {
+                    // Store auth token
+                    localStorage.setItem('adminToken', data.token);
+                    localStorage.setItem('adminEmail', data.email);
+                    localStorage.setItem('adminName', data.name);
+                    
+                    // Calculate token expiry (1 hour from now)
+                    const expiryTime = new Date().getTime() + (60 * 60 * 1000);
+                    localStorage.setItem('tokenExpiry', expiryTime.toString());
+                    
+                    showSuccess('Authentication successful! Redirecting to dashboard...');
+                    setTimeout(() => {
+                        window.location.href = '/admin.html';
+                    }, 1500);
+                } else {
+                    showError(data.message || 'Access denied. Your email is not authorized.');
+                    showLoading(false);
+                }
+            })
+            .catch(error => {
+                console.error('Error:', error);
+                showError('Authentication failed. Please try again.');
+                showLoading(false);
+            });
+        }
+
+        // Handle email magic link
+        document.getElementById('emailLoginForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            const email = document.getElementById('adminEmail').value.trim();
+            
+            showLoading(true);
+            
+            fetch(`${API_URL}/api/auth/email-login`, {
+                method: 'POST',
+                headers: {
+                    'Content-Type': 'application/json'
+                },
+                body: JSON.stringify({ email })
+            })
+            .then(res => res.json())
+            .then(data => {
+                if (data.success) {
+                    showSuccess('Check your email for the magic login link!');
+                    document.getElementById('emailLoginForm').reset();
+                } else {
+                    showError(data.message || 'Email not found in admin list.');
+                }
+                showLoading(false);
+            })
+            .catch(error => {
+                console.error('Error:', error);
+                showError('Failed to process request. Please try again.');
+                showLoading(false);
+            });
+        });
+
+        function showLoading(show) {
+            const loadingDiv = document.getElementById('loadingDiv');
+            const loginContent = document.getElementById('loginContent');
+            
+            if (show) {
+                loadingDiv.classList.add('show');
+                loginContent.style.display = 'none';
+            } else {
+                loadingDiv.classList.remove('show');
+                loginContent.style.display = 'block';
+            }
+        }
+
+        function showError(message) {
+            const errorDiv = document.getElementById('errorMessage');
+            const errorText = document.getElementById('errorText');
+            errorText.textContent = message;
+            errorDiv.style.display = 'flex';
+            
+            // Auto-hide after 5 seconds
+            setTimeout(() => {
+                errorDiv.style.display = 'none';
+            }, 5000);
+        }
+
+        function showSuccess(message) {
+            const successDiv = document.getElementById('successMessage');
+            const successText = document.getElementById('successText');
+            successText.textContent = message;
+            successDiv.style.display = 'flex';
+        }
+
+        // Initialize Google Sign-In button after page load
+        window.onload = function() {
+            if (GOOGLE_CLIENT_ID === '53102009738-pafj6gcluv52d9ta979k4sfuo57orcqd.apps.googleusercontent.com') {
+                showError('⚠️ Google Client ID not configured. Please follow the setup instructions in GOOGLE_OAUTH_SETUP.md');
+            }
+        };
+    </script>
+</body>
+</html>
